@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>הדר קבלו – קמפיין</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Heebo", Arial, sans-serif;
+      background: linear-gradient(180deg,#0c1024,#0a0f22);
+      color: #f6f7fb;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 24px;
+      background: #11183a;
+    }
+    header h1 { margin: 0; font-size: 24px; color: gold; }
+    nav a {
+      color: #fff; margin: 0 8px; text-decoration: none; font-weight: 600;
+    }
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: url('https://via.placeholder.com/1400x500/2b2b44/ffffff?text=%D7%94%D7%93%D7%A8+%D7%A7%D7%91%D7%9C%D7%95') center/cover no-repeat;
+      color: #fff;
+    }
+    .hero h2 { font-size: 38px; margin-bottom: 12px; }
+    .btn {
+      display: inline-block;
+      padding: 14px 22px;
+      margin: 8px;
+      background: gold;
+      color: #222;
+      border-radius: 12px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 0 15px rgba(212,175,55,.6);
+    }
+    section { padding: 40px 20px; max-width: 960px; margin: auto; }
+    h3 { color: gold; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+      gap: 12px;
+    }
+    .gallery div {
+      background: #1a1f40;
+      border-radius: 10px;
+      height: 160px;
+      display: flex; align-items: center; justify-content: center;
+      color: #aaa;
+    }
+    footer {
+      background: #11183a;
+      text-align: center;
+      padding: 20px;
+      color: #bbb;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>הדר קבלו</h1>
+    <nav>
+      <a href="#vision">חזון</a>
+      <a href="#method">שיטה</a>
+      <a href="#donate">תרומות</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h2>ביחד מסיימים ש״ס משניות כל חודש!</h2>
+    <p>הצטרפו למהפכה – תרומה אחת = עולם של תורה</p>
+    <a href="#donate" class="btn">אני מצטרף</a>
+  </div>
+
+  <section id="vision">
+    <h3>החזון</h3>
+    <p>
+      לפתח שאיפות תורניות, מנהיגות תורנית, חינוך לידיעת הש״ס כולו –
+      גם משנה וגם גמרא – וליצור דיבוק חברים בציבורא.
+      קבוצות של 18 לומדים מסיימות כל חודש ש״ס משניות מלא.
+    </p>
+  </section>
+
+  <section id="method">
+    <h3>השיטה</h3>
+    <p>
+      כל לומד מקבל חוברת עם 29 פרקי משנה.
+      לאחר 29 יום – כל הקבוצה יחד סיימה את כל הש״ס.
+      קיימות קבוצות רגילות וגם מסלול בר־מצווה – בו נער חוגג סיום ש״ס ביום שמחתו.
+    </p>
+  </section>
+
+  <section id="gallery">
+    <h3>גלריה</h3>
+    <div class="gallery">
+      <div>תמונה 1</div>
+      <div>תמונה 2</div>
+      <div>תמונה 3</div>
+      <div>תמונה 4</div>
+    </div>
+  </section>
+
+  <section id="donate">
+    <h3>תרומות</h3>
+    <p>בחרו סכום, לחצו ותרמו דרך נדרים פלוס:</p>
+    <a class="btn" href="https://www.matara.pro/nedarimplus/online/?mosad=7009520" target="_blank">₪18</a>
+    <a class="btn" href="https://www.matara.pro/nedarimplus/online/?mosad=7009520" target="_blank">₪50</a>
+    <a class="btn" href="https://www.matara.pro/nedarimplus/online/?mosad=7009520" target="_blank">₪100</a>
+    <a class="btn" href="https://www.matara.pro/nedarimplus/online/?mosad=7009520" target="_blank">₪150</a>
+    <a class="btn" href="https://www.matara.pro/nedarimplus/online/?mosad=7009520" target="_blank">₪200 • לתפארת</a>
+    <a class="btn" href="https://www.matara.pro/nedarimplus/online/?mosad=7009520" target="_blank">₪500</a>
+  </section>
+
+  <footer>
+    © הדר קבלו – כל הזכויות שמורות
+  </footer>
+</body>
+</html>
